@@ -66,10 +66,10 @@
     "updated": "2026-11-28 22:53"
   },
   "BCH/USDT": {
-    "direction": "LONG",
-    "entry": 211.8,
-    "strength": 1,
-    "updated": "2026-11-29 03:22"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-11-29 12:16"
   },
   "TRX/USDT": {
     "direction": "SHORT",
@@ -84,10 +84,10 @@
     "updated": "2026-11-28 00:17"
   },
   "ATOM/USDT": {
-    "direction": "SHORT",
-    "entry": 1.189,
-    "strength": 1,
-    "updated": "2026-11-28 17:02"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-11-29 12:16"
   },
   "LTC/USDT": {
     "direction": "FLAT",
