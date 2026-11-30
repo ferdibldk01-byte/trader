@@ -30,10 +30,10 @@
     "updated": "2026-11-30 02:18"
   },
   "DOT/USDT": {
-    "direction": "SHORT",
-    "entry": 0.636,
-    "strength": 1,
-    "updated": "2026-11-29 03:22"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-11-30 11:57"
   },
   "LINK/USDT": {
     "direction": "FLAT",
@@ -78,16 +78,16 @@
     "updated": "2026-11-30 02:18"
   },
   "AVAX/USDT": {
-    "direction": "SHORT",
-    "entry": 6.378,
-    "strength": 1,
-    "updated": "2026-11-30 02:18"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-11-30 11:57"
   },
   "ATOM/USDT": {
-    "direction": "SHORT",
-    "entry": 1.17,
-    "strength": 1,
-    "updated": "2026-11-29 20:45"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-11-30 11:57"
   },
   "LTC/USDT": {
     "direction": "FLAT",
