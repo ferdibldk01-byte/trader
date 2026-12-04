@@ -24,40 +24,40 @@
     "updated": "2026-12-03 16:43"
   },
   "ADA/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "direction": "SHORT",
+    "entry": 0.1357,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "DOT/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-01 16:48"
+    "direction": "SHORT",
+    "entry": 0.582,
+    "strength": 2,
+    "updated": "2026-12-04 18:12"
   },
   "LINK/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "direction": "SHORT",
+    "entry": 8.288,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "NEAR/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "direction": "SHORT",
+    "entry": 3.17,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "UNI/USDT": {
-    "direction": "SHORT",
-    "entry": 4.65,
-    "strength": 1,
-    "updated": "2026-12-03 16:43"
-  },
-  "SOL/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "updated": "2026-12-04 18:12"
+  },
+  "SOL/USDT": {
+    "direction": "SHORT",
+    "entry": 63.93,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "DOGE/USDT": {
     "direction": "FLAT",
@@ -66,10 +66,10 @@
     "updated": "2026-12-04 09:03"
   },
   "BCH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "direction": "SHORT",
+    "entry": 194.5,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "TRX/USDT": {
     "direction": "SHORT",
@@ -84,10 +84,10 @@
     "updated": "2026-12-03 16:43"
   },
   "ATOM/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-04 09:03"
+    "direction": "SHORT",
+    "entry": 1.057,
+    "strength": 1,
+    "updated": "2026-12-04 18:12"
   },
   "LTC/USDT": {
     "direction": "SHORT",
