@@ -48,22 +48,22 @@
     "updated": "2026-12-06 07:54"
   },
   "UNI/USDT": {
-    "direction": "SHORT",
-    "entry": 3.835,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 23:00"
   },
   "SOL/USDT": {
-    "direction": "SHORT",
-    "entry": 57.61,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 23:00"
   },
   "DOGE/USDT": {
-    "direction": "SHORT",
-    "entry": 0.04475,
-    "strength": 1,
-    "updated": "2026-12-05 18:15"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 23:00"
   },
   "BCH/USDT": {
     "direction": "FLAT",
@@ -72,10 +72,10 @@
     "updated": "2026-12-06 16:40"
   },
   "TRX/USDT": {
-    "direction": "SHORT",
-    "entry": 0.2573,
-    "strength": 1,
-    "updated": "2026-12-05 18:15"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 23:00"
   },
   "AVAX/USDT": {
     "direction": "FLAT",
@@ -90,9 +90,9 @@
     "updated": "2026-12-06 07:54"
   },
   "LTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 34.17,
+    "strength": 1,
+    "updated": "2026-12-06 23:00"
   }
 }
