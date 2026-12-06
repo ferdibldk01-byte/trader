@@ -1,27 +1,27 @@
 {
   "BTC/USDT": {
-    "direction": "SHORT",
-    "entry": 45195.67,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "ETH/USDT": {
-    "direction": "SHORT",
-    "entry": 1409.35,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "BNB/USDT": {
-    "direction": "SHORT",
-    "entry": 445.83,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "XRP/USDT": {
-    "direction": "SHORT",
-    "entry": 0.753,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "ADA/USDT": {
     "direction": "FLAT",
@@ -30,16 +30,16 @@
     "updated": "2026-12-06 07:54"
   },
   "DOT/USDT": {
-    "direction": "SHORT",
-    "entry": 0.507,
-    "strength": 1,
-    "updated": "2026-12-05 18:15"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "LINK/USDT": {
-    "direction": "SHORT",
-    "entry": 7.598,
-    "strength": 1,
-    "updated": "2026-12-05 09:20"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "NEAR/USDT": {
     "direction": "FLAT",
@@ -66,10 +66,10 @@
     "updated": "2026-12-05 18:15"
   },
   "BCH/USDT": {
-    "direction": "SHORT",
-    "entry": 157.9,
-    "strength": 1,
-    "updated": "2026-12-05 18:15"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   },
   "TRX/USDT": {
     "direction": "SHORT",
@@ -90,9 +90,9 @@
     "updated": "2026-12-06 07:54"
   },
   "LTC/USDT": {
-    "direction": "SHORT",
-    "entry": 32.86,
-    "strength": 1,
-    "updated": "2026-12-05 18:15"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-06 16:40"
   }
 }
