@@ -1,21 +1,21 @@
 {
   "BTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 46371.88,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 1411.89,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "BNB/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 437.35,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "XRP/USDT": {
     "direction": "FLAT",
@@ -30,16 +30,16 @@
     "updated": "2026-12-06 07:54"
   },
   "DOT/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 0.526,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "LINK/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 7.313,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "NEAR/USDT": {
     "direction": "FLAT",
@@ -48,10 +48,10 @@
     "updated": "2026-12-08 04:42"
   },
   "UNI/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-08 04:42"
+    "direction": "SHORT",
+    "entry": 3.874,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "SOL/USDT": {
     "direction": "FLAT",
@@ -84,15 +84,15 @@
     "updated": "2026-12-06 07:54"
   },
   "ATOM/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-07 15:53"
+    "direction": "SHORT",
+    "entry": 1.015,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   },
   "LTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-08 04:42"
+    "direction": "SHORT",
+    "entry": 35.11,
+    "strength": 1,
+    "updated": "2026-12-08 16:03"
   }
 }
