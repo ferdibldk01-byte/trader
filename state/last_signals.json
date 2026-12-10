@@ -1,9 +1,9 @@
 {
   "BTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-10 05:07"
+    "direction": "SHORT",
+    "entry": 47336.85,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "ETH/USDT": {
     "direction": "FLAT",
@@ -18,16 +18,16 @@
     "updated": "2026-12-09 01:58"
   },
   "XRP/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 16:40"
+    "direction": "SHORT",
+    "entry": 0.7894,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "ADA/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 07:54"
+    "direction": "SHORT",
+    "entry": 0.1262,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "DOT/USDT": {
     "direction": "FLAT",
@@ -42,28 +42,28 @@
     "updated": "2026-12-09 01:58"
   },
   "NEAR/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-08 04:42"
+    "direction": "SHORT",
+    "entry": 2.66,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "UNI/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-09 01:58"
+    "direction": "SHORT",
+    "entry": 3.779,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "SOL/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-10 05:07"
+    "direction": "SHORT",
+    "entry": 58.87,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "DOGE/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-06 23:00"
+    "direction": "SHORT",
+    "entry": 0.04753,
+    "strength": 1,
+    "updated": "2026-12-10 21:06"
   },
   "BCH/USDT": {
     "direction": "FLAT",
