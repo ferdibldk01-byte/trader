@@ -6,10 +6,10 @@
     "updated": "2026-12-17 02:55"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-17 02:55"
+    "direction": "LONG",
+    "entry": 1479.79,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
   },
   "BNB/USDT": {
     "direction": "FLAT",
@@ -18,10 +18,10 @@
     "updated": "2026-12-17 02:55"
   },
   "XRP/USDT": {
-    "direction": "SHORT",
-    "entry": 0.7279,
-    "strength": 2,
-    "updated": "2026-12-16 15:32"
+    "direction": "LONG",
+    "entry": 0.7727,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
   },
   "ADA/USDT": {
     "direction": "FLAT",
@@ -36,10 +36,10 @@
     "updated": "2026-12-17 09:00"
   },
   "LINK/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-17 09:00"
+    "direction": "LONG",
+    "entry": 7.587,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
   },
   "NEAR/USDT": {
     "direction": "FLAT",
@@ -48,22 +48,22 @@
     "updated": "2026-12-17 09:00"
   },
   "UNI/USDT": {
+    "direction": "LONG",
+    "entry": 4.062,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
+  },
+  "SOL/USDT": {
+    "direction": "LONG",
+    "entry": 57.79,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
+  },
+  "DOGE/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-17 09:00"
-  },
-  "SOL/USDT": {
-    "direction": "SHORT",
-    "entry": 55.48,
-    "strength": 1,
-    "updated": "2026-12-15 09:03"
-  },
-  "DOGE/USDT": {
-    "direction": "SHORT",
-    "entry": 0.04557,
-    "strength": 1,
-    "updated": "2026-12-17 09:00"
+    "updated": "2026-12-17 15:39"
   },
   "BCH/USDT": {
     "direction": "FLAT",
@@ -78,10 +78,10 @@
     "updated": "2026-12-16 22:49"
   },
   "AVAX/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-17 09:00"
+    "direction": "LONG",
+    "entry": 6.01,
+    "strength": 1,
+    "updated": "2026-12-17 15:39"
   },
   "ATOM/USDT": {
     "direction": "FLAT",
