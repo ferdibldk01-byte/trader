@@ -1,21 +1,21 @@
 {
   "BTC/USDT": {
-    "direction": "SHORT",
-    "entry": 44577.49,
-    "strength": 1,
-    "updated": "2026-12-15 09:03"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-17 02:55"
   },
   "ETH/USDT": {
-    "direction": "SHORT",
-    "entry": 1338.48,
-    "strength": 1,
-    "updated": "2026-12-16 15:32"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-17 02:55"
   },
   "BNB/USDT": {
-    "direction": "SHORT",
-    "entry": 422.88,
-    "strength": 1,
-    "updated": "2026-12-16 15:32"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-17 02:55"
   },
   "XRP/USDT": {
     "direction": "SHORT",
@@ -36,10 +36,10 @@
     "updated": "2026-12-15 09:03"
   },
   "LINK/USDT": {
-    "direction": "SHORT",
-    "entry": 6.842,
+    "direction": "LONG",
+    "entry": 7.066,
     "strength": 1,
-    "updated": "2026-12-16 15:32"
+    "updated": "2026-12-17 02:55"
   },
   "NEAR/USDT": {
     "direction": "SHORT",
@@ -48,10 +48,10 @@
     "updated": "2026-12-16 15:32"
   },
   "UNI/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-16 04:27"
+    "direction": "LONG",
+    "entry": 3.944,
+    "strength": 1,
+    "updated": "2026-12-17 02:55"
   },
   "SOL/USDT": {
     "direction": "SHORT",
@@ -60,10 +60,10 @@
     "updated": "2026-12-15 09:03"
   },
   "DOGE/USDT": {
-    "direction": "SHORT",
-    "entry": 0.04488,
-    "strength": 1,
-    "updated": "2026-12-16 04:27"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-17 02:55"
   },
   "BCH/USDT": {
     "direction": "FLAT",
@@ -78,10 +78,10 @@
     "updated": "2026-12-16 22:49"
   },
   "AVAX/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-13 08:01"
+    "direction": "LONG",
+    "entry": 5.802,
+    "strength": 1,
+    "updated": "2026-12-17 02:55"
   },
   "ATOM/USDT": {
     "direction": "FLAT",
