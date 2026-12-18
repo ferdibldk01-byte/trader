@@ -6,10 +6,10 @@
     "updated": "2026-12-18 03:00"
   },
   "ETH/USDT": {
-    "direction": "SHORT",
-    "entry": 1422.62,
-    "strength": 1,
-    "updated": "2026-12-18 03:00"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-18 09:13"
   },
   "BNB/USDT": {
     "direction": "SHORT",
@@ -42,10 +42,10 @@
     "updated": "2026-12-17 23:43"
   },
   "NEAR/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-17 09:00"
+    "direction": "SHORT",
+    "entry": 2.251,
+    "strength": 1,
+    "updated": "2026-12-18 09:13"
   },
   "UNI/USDT": {
     "direction": "LONG",
