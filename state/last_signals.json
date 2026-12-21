@@ -84,15 +84,15 @@
     "updated": "2026-12-20 22:56"
   },
   "ATOM/USDT": {
-    "direction": "SHORT",
-    "entry": 0.946,
-    "strength": 1,
-    "updated": "2026-12-20 22:56"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-21 01:43"
   },
   "LTC/USDT": {
-    "direction": "LONG",
-    "entry": 44.1,
-    "strength": 1,
-    "updated": "2026-12-20 19:42"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-21 01:43"
   }
 }
