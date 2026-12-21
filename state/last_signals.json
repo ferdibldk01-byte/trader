@@ -1,9 +1,9 @@
 {
   "BTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-19 08:48"
+    "direction": "SHORT",
+    "entry": 44869.59,
+    "strength": 1,
+    "updated": "2026-12-21 18:00"
   },
   "ETH/USDT": {
     "direction": "FLAT",
@@ -18,28 +18,28 @@
     "updated": "2026-12-20 05:25"
   },
   "XRP/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-20 05:25"
+    "direction": "SHORT",
+    "entry": 0.7496,
+    "strength": 1,
+    "updated": "2026-12-21 18:00"
   },
   "ADA/USDT": {
-    "direction": "SHORT",
-    "entry": 0.13,
-    "strength": 1,
-    "updated": "2026-12-21 08:01"
-  },
-  "DOT/USDT": {
-    "direction": "LONG",
-    "entry": 0.572,
-    "strength": 1,
-    "updated": "2026-12-21 08:01"
-  },
-  "LINK/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-20 00:14"
+    "updated": "2026-12-21 18:00"
+  },
+  "DOT/USDT": {
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-21 18:00"
+  },
+  "LINK/USDT": {
+    "direction": "LONG",
+    "entry": 7.639,
+    "strength": 1,
+    "updated": "2026-12-21 18:00"
   },
   "NEAR/USDT": {
     "direction": "FLAT",
@@ -54,10 +54,10 @@
     "updated": "2026-12-20 15:56"
   },
   "SOL/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-20 10:58"
+    "direction": "SHORT",
+    "entry": 57.24,
+    "strength": 1,
+    "updated": "2026-12-21 18:00"
   },
   "DOGE/USDT": {
     "direction": "FLAT",
@@ -84,15 +84,15 @@
     "updated": "2026-12-20 22:56"
   },
   "ATOM/USDT": {
-    "direction": "SHORT",
-    "entry": 0.933,
-    "strength": 1,
-    "updated": "2026-12-21 08:01"
-  },
-  "LTC/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-21 01:43"
+    "updated": "2026-12-21 18:00"
+  },
+  "LTC/USDT": {
+    "direction": "LONG",
+    "entry": 41.48,
+    "strength": 1,
+    "updated": "2026-12-21 18:00"
   }
 }
