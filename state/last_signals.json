@@ -1,33 +1,33 @@
 {
   "BTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 20:05"
+    "direction": "LONG",
+    "entry": 47743.94,
+    "strength": 1,
+    "updated": "2026-12-24 06:53"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 14:29"
+    "direction": "LONG",
+    "entry": 1544.66,
+    "strength": 1,
+    "updated": "2026-12-24 06:53"
   },
   "BNB/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 06:43"
+    "direction": "LONG",
+    "entry": 457.4,
+    "strength": 1,
+    "updated": "2026-12-24 06:53"
   },
   "XRP/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 20:05"
+    "direction": "LONG",
+    "entry": 0.7855,
+    "strength": 1,
+    "updated": "2026-12-24 06:53"
   },
   "ADA/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 20:05"
+    "direction": "LONG",
+    "entry": 0.1289,
+    "strength": 1,
+    "updated": "2026-12-24 06:53"
   },
   "DOT/USDT": {
     "direction": "FLAT",
