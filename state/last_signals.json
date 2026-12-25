@@ -18,10 +18,10 @@
     "updated": "2026-12-25 00:26"
   },
   "XRP/USDT": {
-    "direction": "LONG",
-    "entry": 0.7855,
-    "strength": 1,
-    "updated": "2026-12-24 06:53"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-25 23:40"
   },
   "ADA/USDT": {
     "direction": "FLAT",
