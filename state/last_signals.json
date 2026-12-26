@@ -1,9 +1,9 @@
 {
   "BTC/USDT": {
-    "direction": "LONG",
-    "entry": 47743.94,
-    "strength": 1,
-    "updated": "2026-12-24 06:53"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-26 03:41"
   },
   "ETH/USDT": {
     "direction": "FLAT",
@@ -54,10 +54,10 @@
     "updated": "2026-12-25 19:58"
   },
   "SOL/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 06:43"
+    "direction": "SHORT",
+    "entry": 60.56,
+    "strength": 1,
+    "updated": "2026-12-26 03:41"
   },
   "DOGE/USDT": {
     "direction": "FLAT",
@@ -78,10 +78,10 @@
     "updated": "2026-12-25 14:23"
   },
   "AVAX/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-25 19:58"
+    "direction": "SHORT",
+    "entry": 5.862,
+    "strength": 1,
+    "updated": "2026-12-26 03:41"
   },
   "ATOM/USDT": {
     "direction": "FLAT",
