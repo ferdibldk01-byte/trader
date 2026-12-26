@@ -54,10 +54,10 @@
     "updated": "2026-12-25 19:58"
   },
   "SOL/USDT": {
-    "direction": "LONG",
-    "entry": 59.75,
-    "strength": 1,
-    "updated": "2026-12-26 10:42"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-26 16:42"
   },
   "DOGE/USDT": {
     "direction": "FLAT",
@@ -84,10 +84,10 @@
     "updated": "2026-12-26 03:41"
   },
   "ATOM/USDT": {
-    "direction": "SHORT",
-    "entry": 0.941,
-    "strength": 1,
-    "updated": "2026-12-26 10:42"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-26 16:42"
   },
   "LTC/USDT": {
     "direction": "FLAT",
