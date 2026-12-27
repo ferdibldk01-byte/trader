@@ -6,10 +6,10 @@
     "updated": "2026-12-26 03:41"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-25 19:58"
+    "direction": "LONG",
+    "entry": 1609.83,
+    "strength": 1,
+    "updated": "2026-12-27 18:38"
   },
   "BNB/USDT": {
     "direction": "FLAT",
@@ -48,16 +48,16 @@
     "updated": "2026-12-23 14:29"
   },
   "UNI/USDT": {
-    "direction": "LONG",
-    "entry": 4.685,
-    "strength": 1,
-    "updated": "2026-12-27 13:44"
-  },
-  "SOL/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-26 16:42"
+    "updated": "2026-12-27 18:38"
+  },
+  "SOL/USDT": {
+    "direction": "LONG",
+    "entry": 61.01,
+    "strength": 1,
+    "updated": "2026-12-27 18:38"
   },
   "DOGE/USDT": {
     "direction": "FLAT",
@@ -66,10 +66,10 @@
     "updated": "2026-12-25 00:26"
   },
   "BCH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-25 19:58"
+    "direction": "LONG",
+    "entry": 189.7,
+    "strength": 1,
+    "updated": "2026-12-27 18:38"
   },
   "TRX/USDT": {
     "direction": "LONG",
@@ -90,9 +90,9 @@
     "updated": "2026-12-27 00:13"
   },
   "LTC/USDT": {
-    "direction": "LONG",
-    "entry": 42.77,
-    "strength": 1,
-    "updated": "2026-12-27 13:44"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2026-12-27 18:38"
   }
 }
