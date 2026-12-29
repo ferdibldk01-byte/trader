@@ -6,10 +6,10 @@
     "updated": "2026-12-28 20:57"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-28 10:08"
+    "direction": "LONG",
+    "entry": 1574.09,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "BNB/USDT": {
     "direction": "FLAT",
@@ -18,10 +18,10 @@
     "updated": "2026-12-28 10:08"
   },
   "XRP/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-28 10:08"
+    "direction": "SHORT",
+    "entry": 0.7679,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "ADA/USDT": {
     "direction": "SHORT",
@@ -30,28 +30,28 @@
     "updated": "2026-12-27 06:09"
   },
   "DOT/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-28 10:08"
+    "direction": "SHORT",
+    "entry": 0.517,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "LINK/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-23 06:43"
+    "direction": "SHORT",
+    "entry": 7.579,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "NEAR/USDT": {
-    "direction": "SHORT",
-    "entry": 2.127,
-    "strength": 1,
-    "updated": "2026-12-28 20:57"
-  },
-  "UNI/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-28 20:57"
+    "updated": "2026-12-29 03:23"
+  },
+  "UNI/USDT": {
+    "direction": "LONG",
+    "entry": 4.674,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "SOL/USDT": {
     "direction": "FLAT",
@@ -60,16 +60,16 @@
     "updated": "2026-12-27 22:42"
   },
   "DOGE/USDT": {
-    "direction": "SHORT",
-    "entry": 0.0479,
-    "strength": 1,
-    "updated": "2026-12-28 02:30"
-  },
-  "BCH/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2026-12-27 22:42"
+    "updated": "2026-12-29 03:23"
+  },
+  "BCH/USDT": {
+    "direction": "LONG",
+    "entry": 186.9,
+    "strength": 1,
+    "updated": "2026-12-29 03:23"
   },
   "TRX/USDT": {
     "direction": "FLAT",
