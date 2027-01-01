@@ -24,10 +24,10 @@
     "updated": "2027-01-01 10:36"
   },
   "ADA/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 10:36"
+    "direction": "LONG",
+    "entry": 0.1289,
+    "strength": 1,
+    "updated": "2027-01-01 18:39"
   },
   "DOT/USDT": {
     "direction": "FLAT",
@@ -90,9 +90,9 @@
     "updated": "2027-01-01 02:58"
   },
   "LTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 10:36"
+    "direction": "LONG",
+    "entry": 40.73,
+    "strength": 1,
+    "updated": "2027-01-01 18:39"
   }
 }
