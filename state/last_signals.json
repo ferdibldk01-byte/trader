@@ -36,22 +36,22 @@
     "updated": "2026-12-31 16:35"
   },
   "LINK/USDT": {
-    "direction": "SHORT",
-    "entry": 7.478,
-    "strength": 1,
-    "updated": "2026-12-31 16:35"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-01 02:58"
   },
   "NEAR/USDT": {
-    "direction": "LONG",
-    "entry": 2.557,
-    "strength": 1,
-    "updated": "2026-12-31 16:35"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-01 02:58"
   },
   "UNI/USDT": {
-    "direction": "LONG",
-    "entry": 4.699,
-    "strength": 1,
-    "updated": "2026-12-30 14:48"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-01 02:58"
   },
   "SOL/USDT": {
     "direction": "FLAT",
@@ -78,16 +78,16 @@
     "updated": "2026-12-30 20:58"
   },
   "AVAX/USDT": {
-    "direction": "SHORT",
-    "entry": 5.511,
-    "strength": 1,
-    "updated": "2026-12-31 16:35"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-01 02:58"
   },
   "ATOM/USDT": {
-    "direction": "LONG",
-    "entry": 0.996,
-    "strength": 1,
-    "updated": "2026-12-31 08:18"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-01 02:58"
   },
   "LTC/USDT": {
     "direction": "SHORT",
