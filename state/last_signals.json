@@ -6,10 +6,10 @@
     "updated": "2026-12-31 08:18"
   },
   "ETH/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-31 22:23"
+    "direction": "SHORT",
+    "entry": 1550.28,
+    "strength": 1,
+    "updated": "2027-01-02 00:22"
   },
   "BNB/USDT": {
     "direction": "FLAT",
@@ -24,10 +24,10 @@
     "updated": "2027-01-01 10:36"
   },
   "ADA/USDT": {
-    "direction": "LONG",
-    "entry": 0.1289,
-    "strength": 1,
-    "updated": "2027-01-01 18:39"
+    "direction": "FLAT",
+    "entry": null,
+    "strength": 0,
+    "updated": "2027-01-02 00:22"
   },
   "DOT/USDT": {
     "direction": "FLAT",
@@ -48,10 +48,10 @@
     "updated": "2027-01-01 10:36"
   },
   "UNI/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 02:58"
+    "direction": "LONG",
+    "entry": 4.658,
+    "strength": 1,
+    "updated": "2027-01-02 00:22"
   },
   "SOL/USDT": {
     "direction": "FLAT",
@@ -84,15 +84,15 @@
     "updated": "2027-01-01 02:58"
   },
   "ATOM/USDT": {
+    "direction": "SHORT",
+    "entry": 0.901,
+    "strength": 1,
+    "updated": "2027-01-02 00:22"
+  },
+  "LTC/USDT": {
     "direction": "FLAT",
     "entry": null,
     "strength": 0,
-    "updated": "2027-01-01 02:58"
-  },
-  "LTC/USDT": {
-    "direction": "LONG",
-    "entry": 40.73,
-    "strength": 1,
-    "updated": "2027-01-01 18:39"
+    "updated": "2027-01-02 00:22"
   }
 }
