@@ -1,9 +1,9 @@
 {
   "BTC/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-31 08:18"
+    "direction": "SHORT",
+    "entry": 46898.2,
+    "strength": 1,
+    "updated": "2027-01-02 14:09"
   },
   "ETH/USDT": {
     "direction": "FLAT",
@@ -12,16 +12,16 @@
     "updated": "2027-01-02 06:53"
   },
   "BNB/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2026-12-31 16:35"
+    "direction": "SHORT",
+    "entry": 446.9,
+    "strength": 1,
+    "updated": "2027-01-02 14:09"
   },
   "XRP/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 10:36"
+    "direction": "SHORT",
+    "entry": 0.7206,
+    "strength": 1,
+    "updated": "2027-01-02 14:09"
   },
   "ADA/USDT": {
     "direction": "SHORT",
@@ -36,10 +36,10 @@
     "updated": "2027-01-02 06:53"
   },
   "LINK/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 02:58"
+    "direction": "SHORT",
+    "entry": 7.055,
+    "strength": 1,
+    "updated": "2027-01-02 14:09"
   },
   "NEAR/USDT": {
     "direction": "FLAT",
@@ -60,10 +60,10 @@
     "updated": "2027-01-02 06:53"
   },
   "DOGE/USDT": {
-    "direction": "FLAT",
-    "entry": null,
-    "strength": 0,
-    "updated": "2027-01-01 10:36"
+    "direction": "SHORT",
+    "entry": 0.04377,
+    "strength": 1,
+    "updated": "2027-01-02 14:09"
   },
   "BCH/USDT": {
     "direction": "SHORT",
